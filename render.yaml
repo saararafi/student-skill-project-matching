@@ -34,4 +34,3 @@ databases:
   - name: skillmatch-db
     plan: free
     region: singapore
-    postgresVersion: "16"
