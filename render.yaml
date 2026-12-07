@@ -5,7 +5,7 @@ services:
   # (or "New > Blueprint" and point it at this repository)
   # ------------------------------------------------------------------
   - type: web
-    name: skillmatch
+    name: student-skill-project-matching
     runtime: python
     plan: free
     region: singapore
